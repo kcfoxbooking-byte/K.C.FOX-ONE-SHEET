@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K.C. Fox - Media Kit & Partnership One-Sheet</title>
+    <meta name="description" content="K.C. Fox - Influencer & Public Figure Media Kit. 99K Instagram followers, proven engagement, authentic content creation for brand partnerships.">
+    <meta name="keywords" content="influencer, media kit, brand partnerships, Instagram, Facebook, K.C. Fox, Dallas">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.4;
+            color: #2c2c2c;
+            background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FF4500 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #FF6B35 0%, #F7931E 50%, #FF4500 100%);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,107,53,0.1) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.3; }
+            50% { transform: scale(1.1) rotate(180deg); opacity: 0.1; }
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .name {
+            font-size: 4em;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+            letter-spacing: 2px;
+        }
+        
+        .tagline {
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            color: #FF6B35;
+            font-weight: 600;
+        }
+        
+        .location {
+            font-size: 1.2em;
+            font-weight: 500;
+            color: #F7931E;
+        }
+        
+        .zigzag-layout {
+            padding: 40px;
+        }
+        
+        .section-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+            align-items: start;
+        }
+        
+        .section-row:nth-child(even) {
+            direction: rtl;
+        }
+        
+        .section-row:nth-child(even) > * {
+            direction: ltr;
+        }
+        
+        .floating-section {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            position: relative;
+            transform: rotate(-1deg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 3px solid #FF6B35;
+        }
+        
+        .floating-section:hover {
+            transform: rotate(0deg) scale(1.02);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+        }
+        
+        .section-row:nth-child(even) .floating-section {
+            transform: rotate(1deg);
+            border-color: #F7931E;
+        }
+        
+        .section-row:nth-child(even) .floating-section:hover {
+            transform: rotate(0deg) scale(1.02);
+        }
+        
+        .section h2 {
+            color: #2c2c2c;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #FF6B35, #F7931E);
+            border-radius: 2px;
+        }
+        
+        .profile-showcase {
+            text-align: center;
+            background: linear-gradient(135deg, #FF6B35, #F7931E);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(255,107,53,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .profile-showcase::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .profile-image {
+            width: 250px;
+            height: 350px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            object-fit: cover;
+            border: 4px solid white;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .audience-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .platform-card {
+            background: linear-gradient(135deg, #FF6B35, #F7931E);
+            color: white;
+            padding: 25px 20px;
+            border-radius: 15px;
+            text-align: center;
+            transform: skew(-5deg);
+            transition: transform 0.3s ease;
+            box-shadow: 0 10px 25px rgba(255,107,53,0.3);
+        }
+        
+        .platform-card:hover {
+            transform: skew(0deg) scale(1.05);
+        }
+        
+        .platform-card > * {
+            transform: skew(5deg);
+        }
+        
+        .platform-name {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        
+        .followers {
+            font-size: 2em;
+            font-weight: 900;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .engagement {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .creative-pricing {
+            background: #2c2c2c;
+            color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .pricing-header {
+            background: linear-gradient(135deg, #FF6B35, #F7931E);
+            padding: 20px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        
+        .pricing-items {
+            padding: 25px;
+        }
+        
+        .pricing-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255,107,53,0.3);
+            transition: background 0.3s ease;
+        }
+        
+        .pricing-item:hover {
+            background: rgba(255,107,53,0.1);
+            padding-left: 10px;
+        }
+        
+        .pricing-item:last-child {
+            border-bottom: none;
+        }
+        
+        .service-name {
+            font-weight: 600;
+            font-size: 1em;
+        }
+        
+        .service-details {
+            font-size: 0.85em;
+            opacity: 0.8;
+            margin-top: 3px;
+        }
+        
+        .price {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #F7931E;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        
+        .audiences-section {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 30px;
+            border-radius: 20px;
+            border-left: 8px solid #FF6B35;
+        }
+        
+        .audience-group {
+            margin-bottom: 25px;
+        }
+        
+        .audience-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #FF6B35;
+            margin-bottom: 10px;
+        }
+        
+        .audience-desc {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .content-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .tag {
+            background: linear-gradient(135deg, #FF6B35, #F7931E);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 0.9em;
+            font-weight: 500;
+            box-shadow: 0 3px 10px rgba(255,107,53,0.3);
+            transform: rotate(-1deg);
+            transition: transform 0.3s ease;
+        }
+        
+        .tag:nth-child(even) {
+            transform: rotate(1deg);
+        }
+        
+        .tag:hover {
+            transform: rotate(0deg) scale(1.1);
+        }
+        
+        .proof-value {
+            background: #1a1a1a;
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .proof-value::before {
+            content: '★';
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 2em;
+            color: #F7931E;
+            animation: twinkle 2s ease-in-out infinite;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.5; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255,107,53,0.1);
+            border-radius: 15px;
+            border: 2px solid #FF6B35;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: 900;
+            color: #F7931E;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+        
+        .stat-label {
+            font-size: 0.9em;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+        
+        .contact-footer {
+            background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .contact-footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #FF6B35 0%, #F7931E 50%, #FF4500 100%);
+        }
+        
+        .contact-footer h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #F7931E;
+        }
+        
+        .social-handles {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .social-handle {
+            background: linear-gradient(135deg, #FF6B35, #F7931E);
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255,107,53,0.3);
+        }
+        
+        .social-handle:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(255,107,53,0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .section-row {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .name {
+                font-size: 3em;
+            }
+            
+            .profile-image {
+                width: 200px;
+                height: 280px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .social-handles {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .floating-section {
+                transform: none !important;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            }
+            
+            .platform-card {
+                transform: none !important;
+            }
+            
+            .tag {
+                transform: none !important;
+            }
+            
+            .header::after,
+            .profile-showcase::before,
+            .proof-value::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-content">
+                <h1 class="name">K.C. FOX</h1>
+                <p class="tagline">Influencer & Public Figure</p>
+                <p class="location">📍 Dallas, TX</p>
+            </div>
+        </div>
+        
+        <div class="zigzag-layout">
+            <div class="section-row">
+                <div class="floating-section">
+                    <h2>Audience Snapshot</h2>
+                    <div class="audience-cards">
+                        <div class="platform-card">
+                            <div class="platform-name">Instagram</div>
+                            <div class="followers">~99K</div>
+                            <div class="engagement">3–6% engagement</div>
+                            <div class="engagement">Peak: 14%</div>
+                        </div>
+                        <div class="platform-card">
+                            <div class="platform-name">Facebook</div>
+                            <div class="followers">8.6K</div>
+                            <div class="engagement">Reels focused</div>
+                            <div class="engagement">707 Page Likes</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-showcase">
+                    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAH0AZADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUWEHInGBEzKRobHBCCNC0fAVUsTS4QYzomLxFDU2N0RDdFN0gvGTpcKhYnRzcZVzJHU2RqCnw9PUtHCkxaKxlqKzxlVDqxKzxVXGxmLCgpKjxKPCxGTCwMDRyNHZyMDFyMDAxMTEwMHByMDEwMrEyMnDysrDw8PDw8XHx8rGy8fGx8bGxsrJyMjKxsrKy8vKzMzNzMzNzc7PztDO0c7Qz9HO0s/Sz9PT1NPU1NXV1dXW19fY2NjZ2trc3Nzd3d7e3t/f39/g4ODh4eHi4uLj4+Pk5OTl5ubm5+fo6Ojp6urq6+vs7Ozs7e3t7u7u7+/v8PDw8fHx8vLy8/Pz9PT09fX19vb29/f3+Pj4+fn5+vr6+/v7/Pz8/f39/v7+////2gAMAwEAAhEDEQA=" alt="K.C. Fox Profile" class="profile-image">
+                    <h3 style="font-size: 1.4em; margin-bottom: 10px; position: relative; z-index: 1;">Ready to Partner?</h3>
+                    <p style="position: relative; z-index: 1;">Authentic storytelling that resonates</p>
+                </div>
+            </div>
+            
+            <div class="section-row">
+                <div class="floating-section creative-pricing">
+                    <div class="pricing-header">Deliverables & Pricing</div>
+                    <div class="pricing-items">
+                        <div class="pricing-item">
+                            <div>
+                                <div class="service-name">Instagram Feed Post</div>
+                                <div class="service-details">Static image + caption + hashtags</div>
+                            </div>
+                            <div class="price">$900</div>
+                        </div>
+                        <div class="pricing-item">
+                            <div>
+                                <div class="service-name">Instagram Reel</div>
+                                <div class="service-details">15-30s video + trending audio + CTA</div>
+                            </div>
+                            <div class="price">$1,800</div>
+                        </div>
+                        <div class="pricing-item">
+                            <div>
+                                <div class="service-name">Instagram Story Set</div>
+                                <div class="service-details">3-5 slides with swipe-up/CTA</div>
+                            </div>
+                            <div class="price">$400</div>
+                        </div>
+                        <div class="pricing-item">
+                            <div>
+                                <div class="service-name">Facebook Reel</div>
+                                <div class="service-details">Short-form optimized video</div>
+                            </div>
+                            <div class="price">$300</div>
+                        </div>
+                        <div class="pricing-item">
+                            <div>
+                                <div class="service-name">Bundle Package</div>
+                                <div class="service-details">IG Reel + Story + Feed Post</div>
+                            </div>
+                            <div class="price">$3,500</div>
+                        </div>
+                        <div class="pricing-item">
+                            <div>
+                                <div class="service-name">Campaign Bundle</div>
+                                <div class="service-details">Multi-week, 4-6 deliverables</div>
+                            </div>
+                            <div class="price">$5,500–$7,000</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="floating-section audiences-section">
+                    <h2>Target Audiences</h2>
+                    <div class="audience-group">
+                        <div class="audience-title">🎯 Primary Audience</div>
+                        <div class="audience-desc">
+                            <strong>Aspirational Women (25-45)</strong><br>
+                            Career-focused professionals and entrepreneurs seeking lifestyle elevation, financial literacy, and business empowerment. Value-driven consumers who prioritize affordable luxury and smart shopping.
+                        </div>
+                    </div>
+                    <div class="audience-group">
+                        <div class="audience-title">🎯 Secondary Audience</div>
+                        <div class="audience-desc">
+                            <strong>Emerging Leaders (22-35)</strong><br>
+                            Young professionals, side-hustlers, and students building their careers and personal brands. Interested in leadership development, networking, and accessible home décor solutions.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-row">
+                <div class="floating-section">
+                    <h2>Content Focus</h2>
+                    <div class="content-tags">
+                        <div class="tag">Business Strategy</div>
+                        <div class="tag">Lifestyle</div>
+                        <div class="tag">Empowerment</div>
+                        <div class="tag">Financial Literacy</div>
+                        <div class="tag">Home & Décor</div>
+                        <div class="tag">Entrepreneurship</div>
+                        <div class="tag">Leadership</div>
+                        <div class="tag">Affordable Luxury</div>
+                        <div class="tag">Career Development</div>
+                        <div class="tag">Personal Branding</div>
+                    </div>
+                    <p style="margin-top: 20px; color: #666; line-height: 1.6;">
+                        <strong>Recent Performance:</strong> A recent post received ~13.8K likes, demonstrating strong audience engagement and viral potential perfect for home goods and lifestyle brands.
+                    </p>
+                </div>
+                
+                <div class="floating-section proof-value">
+                    <h2 style="color: white;">Proof of Value</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">3-6%</div>
+                            <div class="stat-label">Avg Engagement</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">14%</div>
+                            <div class="stat-label">Peak Engagement</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">27+</div>
+                            <div class="stat-label">Years Media Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100K+</div>
+                            <div class="stat-label">Combined Reach</div>
+                        </div>
+                    </div>
+                    <p style="margin-top: 20px; color: #ccc; font-size: 0.95em; line-height: 1.5;">
+                        <strong>Above Industry Standard:</strong> Consistently performs 2x industry average with proven viral potential and authentic audience engagement. Authority built through 27+ years in broadcast media and successful entrepreneurship.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-footer">
+            <h3>Let's Create Impact Together</h3>
+            <p style="font-size: 1.1em; margin-bottom: 10px;">Authentic content that drives results and resonates with your audience</p>
+            <div class="social-handles">
+                <div class="social-handle">Instagram: @thekcfoxx</div>
+                <div class="social-handle">Facebook: K.C. Fox (Public Figure)</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
